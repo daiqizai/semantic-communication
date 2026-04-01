@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# VS Code
+.vscode/
+
+# Installers
+*.sh
+
+# Logs
+*.log
+
+# Checkpoints / weights
+checkpoints/
+ckpts/
+*.pt
+*.pth
+*.ckpt
+*.bin
+
+# Data
+data/
+datasets/
+
+# Generated figures
+comparison_*.png
+eval_*.png
+performance_*.png
+semantic_com_demo.png
